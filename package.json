@@ -1,0 +1,29 @@
+{
+  "name": "fitdata",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/l-plt/fitData#readme",
+  "bugs": {
+    "url": "https://github.com/l-plt/fitData/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l-plt/fitData.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "express": "^5.1.0",
+    "mariadb": "^3.4.5",
+    "pg": "^8.16.3",
+    "pug": "^3.0.3",
+    "sequelize": "^6.37.7",
+    "sequelize-cli": "^6.6.3"
+  }
+}
