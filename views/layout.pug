@@ -1,0 +1,11 @@
+html
+  head
+    title= title
+  body
+    h1= message
+    - var values = personnes;
+    ul
+      each val in values
+        li= val
+      else
+        li There are no values
